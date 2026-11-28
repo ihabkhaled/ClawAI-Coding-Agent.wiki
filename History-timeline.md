@@ -173,7 +173,7 @@ A pause in features for evidence: a generated surface ledger, then a real VS Cod
 
 ## 7. Parity program finished, 1.81 to 1.84
 
-Four releases in two days closed most of the 108 features. Today `docs/ROADMAP.md` lists 11 still open (F030, F067, F081, F093, F095, F097 to F101, F108).
+Four releases in two days closed most of the 108 features. On 2026-11-28 `docs/ROADMAP.md` lists 10 still open (F030, F081, F093, F095, F097 to F101, F108); F067 shipped in 1.122.0.
 
 - **1.81.0** - 2026-09-29. Scheduled tasks, session worktrees, notebook cell runs, artifact publishing, browser click and type, voice dictation, chat on the secondary side bar. Feature: [scheduler-routines-cloud-runners](Features-scheduler-routines-cloud-runners), [workspace-worktrees](Features-workspace-worktrees), [voice-dictation](Features-voice-dictation).
 - **1.82.0** - 2026-09-29. MCP servers, plugins and marketplaces, `clawai -p` with new exit codes (old 3 and 4 changed), "Rewind to here", optional sandboxed shell, pull requests and multi-agent review. The biggest single release. Feature: [mcp](Features-mcp), [plugins-hooks](Features-plugins-hooks), [headless-cli](Features-headless-cli), [code-review](Features-code-review).

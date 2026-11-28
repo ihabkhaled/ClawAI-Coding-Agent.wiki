@@ -55,7 +55,7 @@ bundles from one source tree (`esbuild.mjs`).
 `tests/unit/sdk-host-free.test.ts` bundles the SDK and CLI graphs and fails if either reaches
 `vscode` ([headless-cli](Features-headless-cli)). The CLI and the SDK share `src/backend`
 through structural ports. Native terminal binaries are copied to `dist/prebuilds`.
-Activation event: `onStartupFinished`. Engines: VS Code `^1.98.0`, Node `>=22.13.0` for the
+Activation event: `onStartupFinished`. Engines: VS Code `^1.106.0`, Node `>=22.13.0` for the
 CLI, the SDK and the build.
 
 ## Layers

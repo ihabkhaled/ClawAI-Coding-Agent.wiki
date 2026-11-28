@@ -13,30 +13,30 @@ for the owner - ask, then record the answer in place of the marker.
 
 ## Libraries (22)
 
-| Library                                 | Ecosystem | Version   | Kind    | Used in   | Page                                                                                   |
-| --------------------------------------- | --------- | --------- | ------- | --------- | -------------------------------------------------------------------------------------- |
-| @homebridge/node-pty-prebuilt-multiarch | npm       | `^0.14.1` | runtime | 1 file    | [homebridge-node-pty-prebuilt-multiarch.md](Libraries-homebridge-node-pty-prebuilt-multiarch) |
-| @playwright/test                        | npm       | `^1.62.0` | dev     | 37 files  | [playwright-test.md](Libraries-playwright-test)                                               |
-| @types/cross-spawn                      | npm       | `^6.0.6`  | dev     | 0 files   | [types-cross-spawn.md](Libraries-types-cross-spawn)                                           |
-| @types/node                             | npm       | `^24.0.0` | dev     | 0 files   | [types-node.md](Libraries-types-node)                                                         |
-| @types/vscode                           | npm       | `^1.98.0` | dev     | 0 files   | [types-vscode.md](Libraries-types-vscode)                                                     |
-| @vitest/coverage-v8                     | npm       | `5.0.1`   | dev     | 0 files   | [vitest-coverage-v8.md](Libraries-vitest-coverage-v8)                                         |
-| @vscode/test-electron                   | npm       | `^3.1.0`  | dev     | 3 files   | [vscode-test-electron.md](Libraries-vscode-test-electron)                                     |
-| @vscode/vsce                            | npm       | `^3.9.2`  | dev     | 0 files   | [vscode-vsce.md](Libraries-vscode-vsce)                                                       |
-| chromium-bidi                           | npm       | `0.4.33`  | runtime | 0 files   | [chromium-bidi.md](Libraries-chromium-bidi)                                                   |
-| cross-spawn                             | npm       | `^7.0.6`  | runtime | 5 files   | [cross-spawn.md](Libraries-cross-spawn)                                                       |
-| esbuild                                 | npm       | `^0.28.1` | dev     | 7 files   | [esbuild.md](Libraries-esbuild)                                                               |
-| eslint                                  | npm       | `^9.39.4` | dev     | 0 files   | [eslint.md](Libraries-eslint)                                                                 |
-| eslint-plugin-import-x                  | npm       | `^4.17.1` | dev     | 1 file    | [eslint-plugin-import-x.md](Libraries-eslint-plugin-import-x)                                 |
-| eslint-plugin-security                  | npm       | `^4.0.1`  | dev     | 1 file    | [eslint-plugin-security.md](Libraries-eslint-plugin-security)                                 |
-| jszip                                   | npm       | `^3.10.1` | runtime | 6 files   | [jszip.md](Libraries-jszip)                                                                   |
-| node-pty                                | npm       | `^1.1.0`  | runtime | 1 file    | [node-pty.md](Libraries-node-pty)                                                             |
-| playwright-core                         | npm       | `^1.62.0` | runtime | 12 files  | [playwright-core.md](Libraries-playwright-core)                                               |
-| prettier                                | npm       | `^3.9.6`  | dev     | 3 files   | [prettier.md](Libraries-prettier)                                                             |
-| typescript                              | npm       | `6.0.3`   | dev     | 2 files   | [typescript.md](Libraries-typescript)                                                         |
-| typescript-eslint                       | npm       | `^8.65.0` | dev     | 2 files   | [typescript-eslint.md](Libraries-typescript-eslint)                                           |
-| vitest                                  | npm       | `5.0.1`   | dev     | 646 files | [vitest.md](Libraries-vitest)                                                                 |
-| zod                                     | npm       | `^4.6.7`  | runtime | 167 files | [zod.md](Libraries-zod)                                                                       |
+| Library                                 | Ecosystem | Version    | Kind    | Used in   | Page                                                                                   |
+| --------------------------------------- | --------- | ---------- | ------- | --------- | -------------------------------------------------------------------------------------- |
+| @homebridge/node-pty-prebuilt-multiarch | npm       | `^0.14.1`  | runtime | 1 file    | [homebridge-node-pty-prebuilt-multiarch.md](Libraries-homebridge-node-pty-prebuilt-multiarch) |
+| @playwright/test                        | npm       | `^1.62.0`  | dev     | 37 files  | [playwright-test.md](Libraries-playwright-test)                                               |
+| @types/cross-spawn                      | npm       | `^6.0.6`   | dev     | 0 files   | [types-cross-spawn.md](Libraries-types-cross-spawn)                                           |
+| @types/node                             | npm       | `^24.0.0`  | dev     | 0 files   | [types-node.md](Libraries-types-node)                                                         |
+| @types/vscode                           | npm       | `^1.106.0` | dev     | 0 files   | [types-vscode.md](Libraries-types-vscode)                                                     |
+| @vitest/coverage-v8                     | npm       | `5.0.1`    | dev     | 0 files   | [vitest-coverage-v8.md](Libraries-vitest-coverage-v8)                                         |
+| @vscode/test-electron                   | npm       | `^3.1.0`   | dev     | 3 files   | [vscode-test-electron.md](Libraries-vscode-test-electron)                                     |
+| @vscode/vsce                            | npm       | `^3.9.2`   | dev     | 0 files   | [vscode-vsce.md](Libraries-vscode-vsce)                                                       |
+| chromium-bidi                           | npm       | `0.4.33`   | runtime | 0 files   | [chromium-bidi.md](Libraries-chromium-bidi)                                                   |
+| cross-spawn                             | npm       | `^7.0.6`   | runtime | 5 files   | [cross-spawn.md](Libraries-cross-spawn)                                                       |
+| esbuild                                 | npm       | `^0.28.1`  | dev     | 7 files   | [esbuild.md](Libraries-esbuild)                                                               |
+| eslint                                  | npm       | `^9.39.4`  | dev     | 0 files   | [eslint.md](Libraries-eslint)                                                                 |
+| eslint-plugin-import-x                  | npm       | `^4.17.1`  | dev     | 1 file    | [eslint-plugin-import-x.md](Libraries-eslint-plugin-import-x)                                 |
+| eslint-plugin-security                  | npm       | `^4.0.1`   | dev     | 1 file    | [eslint-plugin-security.md](Libraries-eslint-plugin-security)                                 |
+| jszip                                   | npm       | `^3.10.1`  | runtime | 6 files   | [jszip.md](Libraries-jszip)                                                                   |
+| node-pty                                | npm       | `^1.1.0`   | runtime | 1 file    | [node-pty.md](Libraries-node-pty)                                                             |
+| playwright-core                         | npm       | `^1.62.0`  | runtime | 12 files  | [playwright-core.md](Libraries-playwright-core)                                               |
+| prettier                                | npm       | `^3.9.6`   | dev     | 3 files   | [prettier.md](Libraries-prettier)                                                             |
+| typescript                              | npm       | `6.0.3`    | dev     | 2 files   | [typescript.md](Libraries-typescript)                                                         |
+| typescript-eslint                       | npm       | `^8.65.0`  | dev     | 2 files   | [typescript-eslint.md](Libraries-typescript-eslint)                                           |
+| vitest                                  | npm       | `5.0.1`    | dev     | 646 files | [vitest.md](Libraries-vitest)                                                                 |
+| zod                                     | npm       | `^4.6.7`   | runtime | 167 files | [zod.md](Libraries-zod)                                                                       |
 
 Regenerate with: `python skills/akinator/scripts/extract_libraries.py --write` - when a dependency is added, removed
 or repinned, or when imports move.
@@ -135,7 +135,7 @@ above happens. It also runs in `scripts/`.
 **[typescript](Libraries-typescript)** `6.0.3` (exact): `tsc --noEmit` only; esbuild does the emit. `strict`,
 target ES2022. `tsconfig.sdk-types.json` emits the SDK declarations. Why the exact pin: _Unknown - ask the owner and record the answer._
 
-**Types.** [@types/vscode](Libraries-types-vscode) `^1.98.0` equals `engines.vscode`; raise both together.
+**Types.** [@types/vscode](Libraries-types-vscode) `^1.106.0` (locked at 1.106.0) equals `engines.vscode`; raise both together. `package:audit` fails when they differ, and the older typings mean a call to an API newer than the floor does not compile.
 [@types/node](Libraries-types-node) is `^24.0.0` while `engines.node` is `>=22.13.0` and CI and `ship` use Node 22. An API
 that exists only in Node 24 would typecheck and fail at run time. This is a risk, not an incident.
 
