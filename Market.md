@@ -99,8 +99,8 @@ The research compared against ROADMAP at 1.84.0 and PARTIAL_REMAINDERS at 1.86.0
 | 14  | Strip hidden content from issues and comments                         | Copilot                                                           | Marked as untrusted data; stripping unconfirmed                                                                                                                                |
 | 15  | A review policy file per repository                                   | Claude `REVIEW.md`                                                | None documented                                                                                                                                                                |
 
-Open parity rows from ClawAI's own audit are the same list seen from inside: F030 (designed, not built), F081, F093, F095, F097,
-F098, F099, F100, F101, F108; F067 shipped in 1.122.0 ([ROADMAP](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/ROADMAP.md), [PARTIAL_REMAINDERS](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/parity/PARTIAL_REMAINDERS.md)).
+Open parity rows from ClawAI's own audit are the same list seen from inside: F030 (designed, not built), F093, F095, F097,
+F098, F099, F100, F101, F108; F067 shipped in 1.122.0 and F081 on 2026-11-29 ([ROADMAP](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/ROADMAP.md), [PARTIAL_REMAINDERS](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/parity/PARTIAL_REMAINDERS.md)).
 
 ## The parity program
 
@@ -113,7 +113,8 @@ F098, F099, F100, F101, F108; F067 shipped in 1.122.0 ([ROADMAP](https://github.
   [REFINED_PLAN](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/parity/REFINED_PLAN.md), [PARTIAL_REMAINDERS](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/parity/PARTIAL_REMAINDERS.md) and the generated
   [SURFACE_INVENTORY](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/parity/SURFACE_INVENTORY.md).
 - **Counts, with dates.** At baseline 0.64.4: 6 shipped, 50 partial, 50 missing, 2 conflict (PROGRAM). At 1.84.0 on 2026-09-30:
-  97 shipped and 11 partial (HANDOVER, ROADMAP). Recount before quoting; the HANDOVER gives the command.
+  97 shipped and 11 partial (HANDOVER, ROADMAP). On 2026-11-29 at 1.126.0: 99 shipped and 9 partial.
+  Recount before quoting; the HANDOVER gives the command.
 - **Two axes.** Axis A asks whether a capability exists. Axis B asks whether it is reachable, installed and proven. REFINED_PLAN
   (2026-09-12) says `"SHIPPED" on axis A is not a delivery claim`. The surface inventory is the axis B ledger.
 - **Surface ledger today.** 170 rows: 98 PASS, 0 FAIL, 2 BLOCKED, 70 NOT RUN, 79 with no test found (file header). Its evidence text cites the installed 1.65.0 VSIX, so it is old.
