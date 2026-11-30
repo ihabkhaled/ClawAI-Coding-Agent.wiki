@@ -47,7 +47,7 @@ parallel one.
 | UX | design system, UX decisions, accessibility | [docs/wiki/ux/](Ux) | 1 | 5 |
 | Project | milestones, status, delivery | [docs/wiki/project/](Project) | 1 | 0 |
 | Risks | open risks, owner, mitigation | [docs/wiki/risks/](Risks) | 1 | 0 |
-| Decisions | the decision log - business and technical decisions, the ADR index | [docs/adr/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/adr/) (adopted); also [docs/wiki/decisions/](Decisions) | 12 | 0 |
+| Decisions | the decision log - business and technical decisions, the ADR index | [docs/adr/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/adr/) (adopted); also [docs/wiki/decisions/](Decisions) | 13 | 0 |
 | Changes | one change record per meaningful change - before, change, now, why | [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md) (adopted) | 1 | 0 |
 | History | every version and revision, what shipped when | [docs/releases/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/releases/) (adopted); also [docs/wiki/history/](History) | 5 | 6 |
 | Glossary | terms - the domain words a newcomer meets, and what each means here | [docs/wiki/glossary.md](Glossary) | 1 | 1 |
