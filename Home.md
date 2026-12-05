@@ -48,7 +48,7 @@ parallel one.
 | Project | milestones, status, delivery | [docs/wiki/project/](Project) | 1 | 0 |
 | Risks | open risks, owner, mitigation | [docs/wiki/risks/](Risks) | 1 | 0 |
 | Decisions | the decision log - business and technical decisions, the ADR index | [docs/adr/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/adr/) (adopted); also [docs/wiki/decisions/](Decisions) | 13 | 0 |
-| Changes | one change record per meaningful change - before, change, now, why | [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md) (adopted) | 1 | 0 |
+| Changes | one change record per meaningful change - before, change, now, why | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (adopted); also [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md) | 2 | 0 |
 | History | every version and revision, what shipped when | [docs/releases/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/releases/) (adopted); also [docs/wiki/history/](History) | 5 | 6 |
 | Glossary | terms - the domain words a newcomer meets, and what each means here | [docs/wiki/glossary.md](Glossary) | 1 | 1 |
 | Onboarding | how a newcomer, or a fresh agent, gets productive | [README.md (section: Quick start)](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/README.md#quick-start) (adopted) | 1 | 0 |
@@ -58,7 +58,7 @@ that holds no page, counts as one gap; so does every line that is
 exactly the gap marker. List them as questions for the owner with
 `python skills/akinator/scripts/akinator_wiki.py gaps`.
 
-## Other wiki pages (40)
+## Other wiki pages (42)
 
 - [docs/wiki/features/README.md](Features)
 - [docs/wiki/features/accounts-and-sign-in.md](Features-accounts-and-sign-in)
@@ -89,10 +89,12 @@ exactly the gap marker. List them as questions for the owner with
 - [docs/wiki/features/testing-lanes-live-rounds.md](Features-testing-lanes-live-rounds)
 - [docs/wiki/features/tool-browser.md](Features-tool-browser)
 - [docs/wiki/features/tool-command-shell-process.md](Features-tool-command-shell-process)
+- [docs/wiki/features/tool-contract.md](Features-tool-contract)
 - [docs/wiki/features/tool-file.md](Features-tool-file)
 - [docs/wiki/features/tool-git.md](Features-tool-git)
 - [docs/wiki/features/tool-http.md](Features-tool-http)
 - [docs/wiki/features/tool-pull-requests.md](Features-tool-pull-requests)
+- [docs/wiki/features/tool-ssh.md](Features-tool-ssh)
 - [docs/wiki/features/tool-web-research.md](Features-tool-web-research)
 - [docs/wiki/features/vision-attachments-media.md](Features-vision-attachments-media)
 - [docs/wiki/features/voice-dictation.md](Features-voice-dictation)
