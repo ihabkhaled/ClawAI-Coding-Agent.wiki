@@ -16,27 +16,27 @@ for the owner - ask, then record the answer in place of the marker.
 | Library                                 | Ecosystem | Version    | Kind    | Used in   | Page                                                                                   |
 | --------------------------------------- | --------- | ---------- | ------- | --------- | -------------------------------------------------------------------------------------- |
 | @homebridge/node-pty-prebuilt-multiarch | npm       | `^0.14.1`  | runtime | 1 file    | [homebridge-node-pty-prebuilt-multiarch.md](Libraries-homebridge-node-pty-prebuilt-multiarch) |
-| @playwright/test                        | npm       | `^1.62.0`  | dev     | 37 files  | [playwright-test.md](Libraries-playwright-test)                                               |
+| @playwright/test                        | npm       | `^1.62.0`  | dev     | 39 files  | [playwright-test.md](Libraries-playwright-test)                                               |
 | @types/cross-spawn                      | npm       | `^6.0.6`   | dev     | 0 files   | [types-cross-spawn.md](Libraries-types-cross-spawn)                                           |
 | @types/node                             | npm       | `^24.0.0`  | dev     | 0 files   | [types-node.md](Libraries-types-node)                                                         |
 | @types/vscode                           | npm       | `^1.106.0` | dev     | 0 files   | [types-vscode.md](Libraries-types-vscode)                                                     |
-| @vitest/coverage-v8                     | npm       | `5.0.1`    | dev     | 0 files   | [vitest-coverage-v8.md](Libraries-vitest-coverage-v8)                                         |
+| @vitest/coverage-v8                     | npm       | `5.1.2`    | dev     | 0 files   | [vitest-coverage-v8.md](Libraries-vitest-coverage-v8)                                         |
 | @vscode/test-electron                   | npm       | `^3.1.0`   | dev     | 3 files   | [vscode-test-electron.md](Libraries-vscode-test-electron)                                     |
-| @vscode/vsce                            | npm       | `^3.9.2`   | dev     | 0 files   | [vscode-vsce.md](Libraries-vscode-vsce)                                                       |
+| @vscode/vsce                            | npm       | `^4.1.1`   | dev     | 0 files   | [vscode-vsce.md](Libraries-vscode-vsce)                                                       |
 | chromium-bidi                           | npm       | `0.4.33`   | runtime | 0 files   | [chromium-bidi.md](Libraries-chromium-bidi)                                                   |
-| cross-spawn                             | npm       | `^7.0.6`   | runtime | 5 files   | [cross-spawn.md](Libraries-cross-spawn)                                                       |
-| esbuild                                 | npm       | `^0.28.1`  | dev     | 7 files   | [esbuild.md](Libraries-esbuild)                                                               |
+| cross-spawn                             | npm       | `^7.1.1`   | runtime | 3 files   | [cross-spawn.md](Libraries-cross-spawn)                                                       |
+| esbuild                                 | npm       | `^0.28.1`  | dev     | 8 files   | [esbuild.md](Libraries-esbuild)                                                               |
 | eslint                                  | npm       | `^9.39.4`  | dev     | 0 files   | [eslint.md](Libraries-eslint)                                                                 |
-| eslint-plugin-import-x                  | npm       | `^4.17.1`  | dev     | 1 file    | [eslint-plugin-import-x.md](Libraries-eslint-plugin-import-x)                                 |
+| eslint-plugin-import-x                  | npm       | `^4.18.1`  | dev     | 1 file    | [eslint-plugin-import-x.md](Libraries-eslint-plugin-import-x)                                 |
 | eslint-plugin-security                  | npm       | `^4.0.1`   | dev     | 1 file    | [eslint-plugin-security.md](Libraries-eslint-plugin-security)                                 |
 | jszip                                   | npm       | `^3.10.1`  | runtime | 6 files   | [jszip.md](Libraries-jszip)                                                                   |
 | node-pty                                | npm       | `^1.1.0`   | runtime | 1 file    | [node-pty.md](Libraries-node-pty)                                                             |
 | playwright-core                         | npm       | `^1.62.0`  | runtime | 12 files  | [playwright-core.md](Libraries-playwright-core)                                               |
 | prettier                                | npm       | `^3.9.6`   | dev     | 3 files   | [prettier.md](Libraries-prettier)                                                             |
 | typescript                              | npm       | `6.0.3`    | dev     | 2 files   | [typescript.md](Libraries-typescript)                                                         |
-| typescript-eslint                       | npm       | `^8.65.0`  | dev     | 2 files   | [typescript-eslint.md](Libraries-typescript-eslint)                                           |
-| vitest                                  | npm       | `5.0.1`    | dev     | 646 files | [vitest.md](Libraries-vitest)                                                                 |
-| zod                                     | npm       | `^4.6.7`   | runtime | 167 files | [zod.md](Libraries-zod)                                                                       |
+| typescript-eslint                       | npm       | `^8.74.0`  | dev     | 2 files   | [typescript-eslint.md](Libraries-typescript-eslint)                                           |
+| vitest                                  | npm       | `5.1.2`    | dev     | 749 files | [vitest.md](Libraries-vitest)                                                                 |
+| zod                                     | npm       | `^4.6.7`   | runtime | 180 files | [zod.md](Libraries-zod)                                                                       |
 
 Regenerate with: `python skills/akinator/scripts/extract_libraries.py --write` - when a dependency is added, removed
 or repinned, or when imports move.
@@ -54,10 +54,7 @@ This page is the curated "why" for the libraries declared in `package.json` (7 r
 library still has its own page in this folder with generated facts. Their four curated sections
 (why, how we use it, pitfalls, upgrade notes) still hold the gap marker; this page holds what could
 be found in the code and docs, and the per-library pages link here. `package.json`, the lockfile and
-`context/stack.md` are authoritative for versions. The generated table above is older: it shows `vitest`
-and `@vitest/coverage-v8` `5.0.1`, `typescript-eslint` `^8.65.0` and `eslint-plugin-import-x` `^4.17.1`,
-while `package.json` has `5.1.2`, `5.1.2`, `^8.74.0` and `^4.18.1` (the 1.116.0 upgrade). The
-`node_modules` of the checkout this page was written from also still holds `vitest` 5.0.1.
+`context/stack.md` are authoritative for versions.
 
 ## Runtime libraries
 
@@ -165,8 +162,9 @@ critical files. `coverage:scope` reads tracked files, so a new file must be stag
 needs `npx playwright install chromium`. **[@vscode/test-electron](Libraries-vscode-test-electron)** `^3.1.0`:
 `npm run test:host` downloads the declared VS Code and checks activation.
 
-**[@vscode/vsce](Libraries-vscode-vsce)** `^3.9.2`: builds the VSIX (`scripts/package-extension.mjs`) and backs
-`vsce ls` in `package:audit`. 1.116.0 pinned patched `glob` and `minimatch` through `overrides`. The
+**[@vscode/vsce](Libraries-vscode-vsce)** `^4.1.1`: builds the VSIX (`scripts/package-extension.mjs`) and backs
+`vsce ls` in `package:audit`. 1.116.0 pinned patched `glob` and `minimatch` through `overrides`; 1.145.0
+keeps only the `minimatch` one, because vsce 4 no longer uses `glob`. The
 release job runs `npx --yes @vscode/vsce publish` and `npx --yes ovsx publish`; neither is version-pinned there.
 
 ## Upgrade policy
@@ -179,6 +177,7 @@ No written policy was found. What the repository enforces:
 - `ci.yml` runs `npm audit --omit=dev --audit-level=high`. `security-scan.yml` runs
   `npm audit --audit-level=moderate` and OSV-Scanner on every push and weekly.
 - Advisories are fixed in one batch: 1.116.0 closed 23 (dev tools only) and `npm audit` reported 0.
+  1.145.0 closed the next 8 (dev tools only) by moving vsce to 4.1.1 and `semver` to 7.8.6; 0 again.
 - After any upgrade run `npm run preflight` (Linux, unprivileged). The webview and host lanes run only
   on GitHub ([CI_FAILURES](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/CI_FAILURES.md)).
 - Every change on `main` is a new minor version; a published version is immutable.
