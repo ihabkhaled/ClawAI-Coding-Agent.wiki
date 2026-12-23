@@ -3,7 +3,7 @@
 # Features
 
 One page per feature area of the ClawAI Coding Agent: business why, product why, how it works, decisions,
-dated history, tests and evidence, gaps and open questions. Written on 2026-11-28 from the code, `CHANGELOG.md`,
+dated history, tests and evidence, gaps and open questions. First written on 2026-11-28 from the code, rechecked on 2026-12-24 against version 1.148.0, `CHANGELOG.md`,
 the parity audits and the git history (docs/adr/0009, rule 18). A page changes in the same commit as its code.
 Part of the [project wiki](Home).
 
@@ -65,7 +65,11 @@ Part of the [project wiki](Home).
 | [workspace.contract tool](Features-tool-contract)                                                   | The agent can check an API against an OpenAPI or Postman file. Off by default.                                                                                                                                                  |
 | [Vision, attachments, documents and media read](Features-vision-attachments-media)                  | Attach files and images to a message, let the agent look at a screenshot, and read PDFs, Office files and audio or video as text.                                                                                               |
 | [Voice dictation](Features-voice-dictation)                                                         | A microphone button in the composer turns speech into text, and when the editor cannot do that it says what will work instead.                                                                                                  |
-| [Webview panel, views and commands](Features-webview-views-commands)                                | The ClawAI chat panel, the sidebar views, the status bar, the keybindings and the 70 palette commands that make up the extension's visible surface.                                                                             |
+| [Webview panel, views and commands](Features-webview-views-commands)                                | The ClawAI chat panel, the sidebar views, the status bar, the keybindings and the 152 contributed commands that make up the extension's visible surface.                                                                        |
+| [Every command](Features-commands-reference)                                                        | All 152 commands with id, title, keys, menus and the page that explains each.                                                                                                                                                   |
+| [Every setting](Features-settings-reference)                                                        | All 84 settings with id, type, default, scope and the page that explains each.                                                                                                                                                  |
+| [Every agent tool, hook and file kind](Features-agent-tools-reference)                              | Tools of the editor panel, command line and SDK, hook events, file, media and diagram kinds, slash commands, CLI subcommands and platform groups.                                                                               |
+| [Code map by feature](Features-code-map-by-feature)                                                 | Which source files make up each feature, for every file under `src/`.                                                                                                                                                           |
 | [Workspace, multi-root and worktrees](Features-workspace-worktrees)                                 | The agent works inside one chosen workspace folder, can be granted extra output folders, can work in its own git worktree, and sub-agents can each get an isolated worktree.                                                    |
 | [Zero retention and privacy](Features-zero-retention-privacy)                                       | A zero data retention switch keeps run history in memory only and refuses every feature that needs the server to store content, and several other defaults keep private data off the wire.                                      |
 | [Fix with ClawAI](Features-fix-with-clawai)                                                         | Start an agent run from a problem, a failed test or failed output, with the message, file and lines filled in.                                                                                                                  |
@@ -102,3 +106,10 @@ Part of the [project wiki](Home).
 | [Rules for some files only](Features-scoped-rules)                                                  | Rule files that say which files they are for, loaded only when a matching file is in play.                                                                                                                                      |
 | [Specs: requirements, design, tasks](Features-specs)                                                | Start from a few words or a GitHub issue; ClawAI writes requirements, design and tasks, one file at a time, and you approve each.                                                                                               |
 | [Worktrees ready to run](Features-worktrees-ready-to-run)                                           | A new agent worktree can get the ignored files a project needs, run your set-up command, and be cleaned up safely later.                                                                                                        |
+
+## Review when
+
+- A page is added, renamed or removed in this folder.
+- A command or setting is added to `package.json`.
+
+Last verified: 2026-12-24 against version 1.148.0.

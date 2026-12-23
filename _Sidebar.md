@@ -1,6 +1,8 @@
 **[Home](Home)**
 
+- [Architecture](Architecture)
 - [Business](Business)
+- [Changes](Changes)
 - [Data](Data)
 - [Decisions](Decisions)
 - [Drift](Drift)
@@ -13,9 +15,11 @@
 - [Market](Market)
 - [Observability](Observability)
 - [Onboarding](Onboarding)
+- [Product](Product)
 - [Project](Project)
 - [Requirements](Requirements)
 - [Risks](Risks)
+- [Roadmap](Roadmap)
 - [Security](Security)
 - [Services](Services)
 - [Stack](Stack)
