@@ -85,7 +85,7 @@ All 38 pages in [Features](Features) have a "Decisions" section: what was decide
 - [Release, versioning, ship and CI](Features-release-ship-ci) and [Code review](Features-code-review).
 - [Billing, usage, quotas and receipts](Features-billing-usage-receipts).
 
-## Planned: Wolverine decisions (future, nothing built)
+## Wolverine decisions (in progress; nothing released)
 
 ADR-229 is in the ClawAI platform repository and is not linked here, because this repository builds alone: `<clawai>/docs/13-adr/adr-229-wolverine-planes-and-incident-intake.md`. It is "accepted in part". The owner decided on 2026-11-28:
 
