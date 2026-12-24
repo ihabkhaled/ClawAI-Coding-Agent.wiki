@@ -48,7 +48,7 @@ parallel one.
 | Project | milestones, status, delivery | [docs/wiki/project/](Project) | 1 | 0 |
 | Risks | open risks, owner, mitigation | [docs/wiki/risks/](Risks) | 1 | 0 |
 | Decisions | the decision log - business and technical decisions, the ADR index | [docs/adr/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/adr/) (adopted); also [docs/wiki/decisions/](Decisions) | 26 | 0 |
-| Changes | one change record per meaningful change - before, change, now, why | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (adopted); also [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md), [docs/wiki/changes/](Changes) | 6 | 0 |
+| Changes | one change record per meaningful change - before, change, now, why | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (adopted); also [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md), [docs/wiki/changes/](Changes) | 7 | 0 |
 | History | every version and revision, what shipped when | [docs/releases/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/releases/) (adopted); also [docs/wiki/history/](History) | 5 | 8 |
 | Glossary | terms - the domain words a newcomer meets, and what each means here | [docs/wiki/glossary.md](Glossary) | 1 | 1 |
 | Onboarding | how a newcomer, or a fresh agent, gets productive | [README.md (section: Quick start)](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/README.md#quick-start) (adopted) | 1 | 0 |
@@ -58,7 +58,7 @@ that holds no page, counts as one gap; so does every line that is
 exactly the gap marker. List them as questions for the owner with
 `python skills/akinator/scripts/akinator_wiki.py gaps`.
 
-## Other wiki pages (99)
+## Other wiki pages (100)
 
 - [docs/wiki/features/README.md](Features)
 - [docs/wiki/features/accounts-and-sign-in.md](Features-accounts-and-sign-in)
@@ -149,6 +149,7 @@ exactly the gap marker. List them as questions for the owner with
 - [docs/wiki/features/tool-file.md](Features-tool-file)
 - [docs/wiki/features/tool-git.md](Features-tool-git)
 - [docs/wiki/features/tool-http.md](Features-tool-http)
+- [docs/wiki/features/tool-limits.md](Features-tool-limits)
 - [docs/wiki/features/tool-pull-requests.md](Features-tool-pull-requests)
 - [docs/wiki/features/tool-ssh.md](Features-tool-ssh)
 - [docs/wiki/features/tool-web-research.md](Features-tool-web-research)
@@ -186,6 +187,7 @@ Regenerate this block with `python skills/akinator/scripts/akinator_wiki.py inde
 - [skills/add-a-runtime-tool](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/add-a-runtime-tool/SKILL.md) - add an agent runtime tool
 - [skills/add-a-translated-string](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/add-a-translated-string/SKILL.md) - add a translated string
 - [skills/orchestrate-parallel-agents](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/orchestrate-parallel-agents/SKILL.md) - split a job across parallel child agents
+- [skills/show-the-progress-board](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/show-the-progress-board/SKILL.md) - answer "progress?" with one board of phases, tasks and bars
 - [skills/run-long-commands-with-process-watch](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/run-long-commands-with-process-watch/SKILL.md) - run a long command with process.watch
 - [skills/test-a-ui-with-the-browser-tool](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/test-a-ui-with-the-browser-tool/SKILL.md) - test a UI with the browser tool
 - [skills/test-an-api-with-http-request](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/test-an-api-with-http-request/SKILL.md) - test an API with http.request
