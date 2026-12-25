@@ -8,7 +8,7 @@ What this answers: what changed in the product, release by release, and where th
 
 | What                                          | Home                                                                         |
 | --------------------------------------------- | ---------------------------------------------------------------------------- |
-| Every release, newest first                   | [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md) (1.0.0 to 1.148.0; 1.113 is not in it) |
+| Every release, newest first                   | [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md) (1.0.0 to 1.153.0; 1.113 is not in it) |
 | One big change, with before, after and why    | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (records, below)                             |
 | The story of the project in eras              | [timeline](History-timeline)                                           |
 | Decisions that came with a change             | [decisions](Decisions)                                          |
@@ -30,6 +30,7 @@ What this answers: what changed in the product, release by release, and where th
 | 2026-12-24 | [a failed review is not a clean one](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-goal-review-merge-runs.md)                           | Goal, review and merge runs                                                      |
 | 2026-12-24 | [screen control misuse results](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-screen-control-misuse-results.md)                         | Not passed; screen control is not released                                       |
 | 2026-12-24 | [new features check](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/qa/2026-12-24-new-features-check.md)                                                    | What was checked, and how                                                        |
+| 2026-12-25 | [new chat engine on by default](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-25-new-engine-on-by-default.md)                              | 1.153.0: the engine flip, goal spend, outside-text marking                       |
 
 ## Latest releases
 

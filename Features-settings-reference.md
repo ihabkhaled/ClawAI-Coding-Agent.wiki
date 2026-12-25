@@ -10,14 +10,14 @@
 - **Scope** is where the editor lets the setting be set: `machine` and `application` settings come from your user settings (or this machine) only, so a cloned repository cannot change them.
   `resource` and `window` settings can also be set per workspace folder.
 - Every setting that switches on spending, sending or watching (reviewed auto mode, CI watch, pull request review, model team, inline completion, comment requests, create files, create media,
-  editor readers, failure reports, ClawAI connections, runtime v2 chat) is **off by default** and is read from user settings only.
+  editor readers, failure reports, ClawAI connections) is **off by default** and is read from user settings only.
 - Secrets are never settings. The older `clawAI.backendUrl` and `clawAI.telemetryHeaders` stay only for older setups and are moved or ignored: use the connection screen and **ClawAI: Set Telemetry Headers**.
 - The commands that go with these settings: [commands reference](Features-commands-reference).
 
 ## Counts
 
 - Settings in the manifest: 84. Listed here: 84.
-- Off by default (boolean `false`): 27.
+- Off by default (boolean `false`): 26.
 
 ## Connection to ClawAI
 
@@ -42,7 +42,7 @@
 | `clawAI.agentMode`                           | string: `AUTO`, `PLAN`                                                                                       | `"AUTO"`    | resource | Choose automatic execution or read-only planning.                                                                             | [runtime-v2-runs](Features-runtime-v2-runs)               |
 | `clawAI.autoCompact`                         | string: `off`, `prompt`, `automatic`                                                                         | `"prompt"`  | resource | What to do when a conversation is nearly too long to continue: nothing, offer to summarize it, or summarize it automatically. | [long-sessions-recovery](Features-long-sessions-recovery) |
 | `clawAI.outputStyle`                         | string                                                                                                       | `"default"` | resource | How answers are written: default, concise, explanatory, learning, or a style this workspace defines.                          | [knowledge-notes-memory](Features-knowledge-notes-memory) |
-| `clawAI.chat.useRuntimeV2`                   | boolean                                                                                                      | `false`     | machine  | Use the newer agent engine for chat, `@clawai` and the edit commands; it can be turned off again for one release.             | [runtime-v2-runs](Features-runtime-v2-runs)               |
+| `clawAI.chat.useRuntimeV2`                   | boolean                                                                                                      | `true`      | machine  | Use the newer agent engine for chat, `@clawai` and the edit commands; it can be turned off again for one release.             | [runtime-v2-runs](Features-runtime-v2-runs)               |
 | `clawAI.notifications.suppressLimitRefusals` | boolean                                                                                                      | `false`     | resource | Show a limit-refusal notice (rate limit, quota, spent credit) in the status bar instead of a popup.                           | [billing-usage-receipts](Features-billing-usage-receipts) |
 
 ## Approval and protection
