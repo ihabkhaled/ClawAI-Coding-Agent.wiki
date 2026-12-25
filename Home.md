@@ -43,12 +43,12 @@ parallel one.
 | Infra | environments, deploy, install, runbooks | [docs/wiki/infra/](Infra) | 5 | 2 |
 | Observability | logs, metrics, traces, alerts | [docs/wiki/observability/](Observability) | 1 | 4 |
 | Security | secret handling, auth, threat model | [docs/SECURITY.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/SECURITY.md) (adopted); also [SECURITY.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/SECURITY.md), [docs/wiki/security/](Security) | 4 | 0 |
-| Testing | test strategy, coverage, user acceptance (UAT) | [docs/TESTING.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/TESTING.md) (adopted); also [docs/wiki/testing/](Testing) | 2 | 7 |
+| Testing | test strategy, coverage, user acceptance (UAT) | [docs/TESTING.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/TESTING.md) (adopted); also [docs/qa/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/qa/), [docs/wiki/testing/](Testing) | 3 | 7 |
 | UX | design system, UX decisions, accessibility | [docs/wiki/ux/](Ux) | 1 | 5 |
 | Project | milestones, status, delivery | [docs/wiki/project/](Project) | 1 | 0 |
 | Risks | open risks, owner, mitigation | [docs/wiki/risks/](Risks) | 1 | 0 |
 | Decisions | the decision log - business and technical decisions, the ADR index | [docs/adr/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/adr/) (adopted); also [docs/wiki/decisions/](Decisions) | 26 | 0 |
-| Changes | one change record per meaningful change - before, change, now, why | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (adopted); also [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md), [docs/wiki/changes/](Changes) | 8 | 0 |
+| Changes | one change record per meaningful change - before, change, now, why | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (adopted); also [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md), [docs/wiki/changes/](Changes) | 12 | 0 |
 | History | every version and revision, what shipped when | [docs/releases/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/releases/) (adopted); also [docs/wiki/history/](History) | 5 | 8 |
 | Glossary | terms - the domain words a newcomer meets, and what each means here | [docs/wiki/glossary.md](Glossary) | 1 | 1 |
 | Onboarding | how a newcomer, or a fresh agent, gets productive | [README.md (section: Quick start)](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/README.md#quick-start) (adopted) | 1 | 0 |
@@ -186,6 +186,7 @@ Regenerate this block with `python skills/akinator/scripts/akinator_wiki.py inde
 - [skills/add-a-command-or-view](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/add-a-command-or-view/SKILL.md) - add a command, view or setting
 - [skills/add-a-runtime-tool](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/add-a-runtime-tool/SKILL.md) - add an agent runtime tool
 - [skills/add-a-translated-string](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/add-a-translated-string/SKILL.md) - add a translated string
+- [skills/bump-node](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/bump-node/SKILL.md) - how to bump Node here (`.nvmrc` is the one place)
 - [skills/orchestrate-parallel-agents](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/orchestrate-parallel-agents/SKILL.md) - split a job across parallel child agents
 - [skills/show-the-progress-board](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/show-the-progress-board/SKILL.md) - answer "progress?" with one board of phases, tasks and bars
 - [skills/run-long-commands-with-process-watch](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/skills/run-long-commands-with-process-watch/SKILL.md) - run a long command with process.watch

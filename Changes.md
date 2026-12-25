@@ -9,7 +9,7 @@ What this answers: what changed in the product, release by release, and where th
 | What                                          | Home                                                                         |
 | --------------------------------------------- | ---------------------------------------------------------------------------- |
 | Every release, newest first                   | [CHANGELOG.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/CHANGELOG.md) (1.0.0 to 1.148.0; 1.113 is not in it) |
-| One big change, with before, after and why    | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (four records, below)                        |
+| One big change, with before, after and why    | [docs/changes/](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/) (records, below)                             |
 | The story of the project in eras              | [timeline](History-timeline)                                           |
 | Decisions that came with a change             | [decisions](Decisions)                                          |
 | Failures of the release gate, and the fix     | [docs/CI_FAILURES.md](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/CI_FAILURES.md)                                  |
@@ -25,6 +25,11 @@ What this answers: what changed in the product, release by release, and where th
 | 2026-12-23 | [bulk feature release](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-23-bulk-feature-release.md)                                           | The backlog and the competitor items released together                           |
 | 2026-12-24 | [safer defaults and parallel conversations](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-safer-defaults-and-parallel-conversations.md) | Sandbox on by default, private files everywhere, several conversations at once   |
 | 2026-12-24 | [a fake backend for the editor tests](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-fake-backend-for-the-editor-lane.md)                | The editor tests sign in with no account; they found the wrong server at sign-in |
+| 2026-12-24 | [git after sandboxed commands](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-git-writes-under-the-sandbox.md)                           | A sandboxed command can no longer leave git something that runs outside it       |
+| 2026-12-24 | [the spend limit counts money](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-max-spend-is-money.md)                                     | `--max-spend` stops at an amount, not at a token count                           |
+| 2026-12-24 | [a failed review is not a clean one](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-goal-review-merge-runs.md)                           | Goal, review and merge runs                                                      |
+| 2026-12-24 | [screen control misuse results](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/changes/2026-12-24-screen-control-misuse-results.md)                         | Not passed; screen control is not released                                       |
+| 2026-12-24 | [new features check](https://github.com/ihabkhaled/ClawAI-Coding-Agent/blob/main/docs/qa/2026-12-24-new-features-check.md)                                                    | What was checked, and how                                                        |
 
 ## Latest releases
 
